@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-image: url("../img/fondo-color.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+
+
+}
+
+
+.Tarjeta{
+    display: flex;
+    gap: 50px;
+    max-width: 700px;
+    margin: 150px auto;
+    padding: 35px;
+    background: rgb(1, 1, 31);
+    border-radius: 40px 30px;
+    box-shadow: 10px 10px 10px 10px #CCF5E2;
+    rgba(0, 0, 0, 0.1);
+    font-family: "Merriweather";
+
+}
+
+
+.col-foto img{
+    width: 220px;
+    border-radius: 50%;
+    height: 300px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border: 5px solid pink;
+    text-align: center;
+}
+
+.col-info {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.tecnologias {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    text-align: center;
+}
+
+.tecnologias li {
+    background: #CCF5E2;
+    color: black;
+    padding: 4px 12px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease; transform: 0.3s ease, color 0.3s ease;
+    text-align: center;
+}
+
+.tecnologias li:hover {
+    background: #39A2AE;
+    color: pink;
+    transition: 0.5s;
+    cursor: pointer;
+    transform: translateX(8px);
+    text-align: center;
+}
+
+h3:hover{
+    background: #A3DBE1;
+    color: #DFA5BE;
+    border: 2px solid #A3DBE1;
+    border-radius: 20px;
+    transition: 0.5s;
+    cursor: pointer;
+    text-align: center;
+}
+
+.redes {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    text-align: center;
+    
+}
+
+.redes li {
+    background: pink;
+    color: black;
+    padding: 4px 12px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease; transform: 0.3s ease, color 0.3s ease;
+    text-align: center;
+    
+}
+.redes a{
+    color: #CCF5E2;
+}
+
+h1, h3, p{
+    color: beige;
+}
+
